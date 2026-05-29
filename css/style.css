@@ -1,0 +1,341 @@
+/* ==========================================
+   ПСП "Наталі" - Основні стилі
+   ========================================== */
+
+:root {
+    --primary-green: #4a7c2e;
+    --dark-green: #355c1f;
+    --light-green: #7fb350;
+    --wheat-yellow: #e8b923;
+    --dark-yellow: #c89c17;
+    --bg-light: #f8f9f4;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Навігація */
+.navbar {
+    background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-green) 100%);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9) !important;
+    padding: 0.5rem 1rem !important;
+    transition: all 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--wheat-yellow) !important;
+}
+
+/* Hero банер */
+.hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-green) 50%, var(--light-green) 100%);
+    background-image: 
+        linear-gradient(135deg, rgba(53, 92, 31, 0.85) 0%, rgba(74, 124, 46, 0.75) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 L50 100 M0 50 L100 50' stroke='%23ffffff' stroke-width='0.5' opacity='0.1'/%3E%3C/svg%3E");
+    padding: 120px 0;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to top, rgba(232, 185, 35, 0.3), transparent);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 1.5rem;
+}
+
+.hero .lead {
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+    margin-bottom: 1rem;
+}
+
+/* Заголовок сторінки */
+.page-header {
+    background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-green) 100%);
+    padding: 60px 0;
+    color: white;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Заголовки секцій */
+.section-title {
+    color: var(--dark-green);
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 1.5rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: var(--wheat-yellow);
+    border-radius: 2px;
+}
+
+.text-center .section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Картки переваг */
+.feature-card {
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Картки продукції */
+.product-card {
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.product-card:hover {
+    border-color: var(--wheat-yellow);
+    transform: scale(1.05);
+}
+
+/* Картки послуг */
+.service-card {
+    transition: all 0.3s;
+    border-left: 4px solid var(--primary-green) !important;
+}
+
+.service-card:hover {
+    border-left-color: var(--wheat-yellow) !important;
+    transform: translateX(5px);
+}
+
+/* Інформаційні блоки */
+.info-image {
+    background: linear-gradient(135deg, var(--bg-light), #fff);
+    border-radius: 15px;
+    padding: 60px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.info-image i {
+    font-size: 8rem;
+    color: var(--primary-green);
+    opacity: 0.7;
+}
+
+/* Деталі продукції */
+.product-detail {
+    transition: all 0.3s;
+}
+
+.product-detail:hover {
+    background-color: #fff !important;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1) !important;
+}
+
+.product-icon {
+    font-size: 6rem;
+}
+
+/* Види діяльності */
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px;
+    background: var(--bg-light);
+    border-radius: 8px;
+    border-left: 3px solid var(--primary-green);
+    height: 100%;
+}
+
+.activity-item i {
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+.activity-item h6 {
+    color: var(--dark-green);
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* Контактні блоки */
+.contact-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--primary-green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* Форма */
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.2rem rgba(74, 124, 46, 0.25);
+}
+
+/* Кнопки */
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+
+.btn-warning {
+    background-color: var(--wheat-yellow);
+    border-color: var(--wheat-yellow);
+    color: #333;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: var(--dark-yellow);
+    border-color: var(--dark-yellow);
+}
+
+/* CTA секція */
+.cta-section {
+    background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-green) 100%);
+    position: relative;
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M0 20 Q10 10 20 20 T40 20' fill='none' stroke='%23ffffff' stroke-width='0.5' opacity='0.1'/%3E%3C/svg%3E");
+    opacity: 0.3;
+}
+
+.cta-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Карта */
+.map-container {
+    border: 3px solid var(--primary-green);
+}
+
+/* Підвал */
+footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%) !important;
+}
+
+footer h5 {
+    color: var(--wheat-yellow);
+    margin-bottom: 1rem;
+}
+
+footer a:hover {
+    color: var(--wheat-yellow) !important;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .hero {
+        padding: 80px 0;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .info-image {
+        padding: 40px;
+        margin-top: 30px;
+    }
+    
+    .info-image i {
+        font-size: 5rem;
+    }
+    
+    .product-icon {
+        font-size: 4rem;
+        margin-bottom: 20px;
+    }
+}
+
+/* Анімація появи */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content > * {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.hero-content > *:nth-child(2) { animation-delay: 0.2s; }
+.hero-content > *:nth-child(3) { animation-delay: 0.4s; }
+.hero-content > *:nth-child(4) { animation-delay: 0.6s; }

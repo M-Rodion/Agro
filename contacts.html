@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — ПСП "Наталі"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-wheat-awn me-2"></i>ПСП "Наталі"</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">Про нас</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Продукція</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Послуги</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contacts.html">Контакти</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <h1 class="text-white">Контакти</h1>
+        <p class="text-white-50 mb-0">Зв'яжіться з нами зручним для вас способом</p>
+    </div>
+</div>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Контактна інформація -->
+            <div class="col-md-5">
+                <h3 class="section-title">Наші реквізити</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-building"></i></div>
+                    <div>
+                        <h6 class="mb-1">Повна назва</h6>
+                        <p class="mb-0">Приватне сільськогосподарське підприємство "Наталі"</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h6 class="mb-1">Адреса</h6>
+                        <p class="mb-0">08832, Київська обл., Обухівський р-н,<br>с. Зеленьки, вул. Шпака Івана, 12</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h6 class="mb-1">Телефони</h6>
+                        <p class="mb-0">
+                            <a href="tel:+380457234567" class="text-decoration-none text-dark">+380 (45) 723-45-67</a> (стаціонарний)<br>
+                            <a href="tel:+380671234567" class="text-decoration-none text-dark">+380 (67) 123-45-67</a> (мобільний)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h6 class="mb-1">Email</h6>
+                        <p class="mb-0">
+                            <a href="mailto:info@natali-agro.com.ua" class="text-decoration-none text-dark">info@natali-agro.com.ua</a> — загальні питання<br>
+                            <a href="mailto:sales@natali-agro.com.ua" class="text-decoration-none text-dark">sales@natali-agro.com.ua</a> — відділ збуту
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h6 class="mb-1">Графік роботи</h6>
+                        <p class="mb-0">Пн–Пт: 08:00 – 17:00<br>Сб: 09:00 – 14:00<br>Нд: вихідний</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-file-contract"></i></div>
+                    <div>
+                        <h6 class="mb-1">Юридичні реквізити</h6>
+                        <p class="mb-0 small">
+                            <strong>Код ЄДРПОУ:</strong> 30830710<br>
+                            <strong>Дата реєстрації:</strong> 11.05.2000<br>
+                            <strong>Статутний капітал:</strong> 1 000,00 грн<br>
+                            <strong>Директор:</strong> Мокрогуз Н. М.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма зворотного зв'язку -->
+            <div class="col-md-7">
+                <h3 class="section-title">Залишити заявку</h3>
+                <form id="contactForm" class="contact-form p-4 bg-light rounded shadow-sm">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Ваше ім'я *</label>
+                        <input type="text" class="form-control" id="name" required placeholder="Іван Іванов">
+                    </div>
+                    <div class="mb-3">
+                        <label for="company" class="form-label">Компанія</label>
+                        <input type="text" class="form-control" id="company" placeholder="ТОВ 'Приклад'">
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="phone" class="form-label">Телефон *</label>
+                            <input type="tel" class="form-control" id="phone" required placeholder="+380...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="example@mail.com">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="product" class="form-label">Цікавить продукція</label>
+                        <select class="form-select" id="product">
+                            <option selected>Оберіть культуру...</option>
+                            <option>Пшениця</option>
+                            <option>Ячмінь</option>
+                            <option>Соя</option>
+                            <option>Кукурудза</option>
+                            <option>Соняшник</option>
+                            <option>Інше</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Повідомлення *</label>
+                        <textarea class="form-control" id="message" rows="4" required placeholder="Опишіть ваш запит: обсяги, терміни, умови..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success btn-lg">
+                        <i class="fas fa-paper-plane me-2"></i>Надіслати заявку
+                    </button>
+                    <div id="formMessage" class="mt-3"></div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Карта -->
+        <h3 class="section-title mt-5">Як нас знайти</h3>
+        <div class="map-container shadow-sm rounded overflow-hidden">
+            <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=30.938183362058725%2C49.71031081832938%2C30.958183362058725%2C49.73031081832938&amp;layer=mapnik&amp;marker=49.72031081832938%2C30.948183362058725" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+            <div class="text-center mt-2">
+                <a href="https://www.openstreetmap.org/?mlat=49.72031&amp;mlon=30.94818#map=16/49.72031/30.94818" target="_blank" class="btn btn-sm btn-outline-success">
+                    <i class="fas fa-external-link-alt me-1"></i>Відкрити велику карту
+                </a>
+                <a href="https://www.google.com/maps?q=49.72031081832938,30.948183362058725" target="_blank" class="btn btn-sm btn-outline-success">
+                    <i class="fab fa-google me-1"></i>Відкрити в Google Maps
+                </a>
+            </div>
+        </div>
+        <p class="text-muted mt-2 small text-center">с. Зеленьки, Обухівський район, Київська область</p>
+    </div>
+</section>
+
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5><i class="fas fa-wheat-awn me-2"></i>ПСП "Наталі"</h5>
+                <p class="small">Сільськогосподарське підприємство Київської області.</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Контакти</h5>
+                <p class="small mb-1"><i class="fas fa-map-marker-alt me-2"></i>с. Зеленьки, Обухівський р-н</p>
+                <p class="small mb-1"><i class="fas fa-phone me-2"></i>+380 (67) 123-45-67</p>
+                <p class="small mb-1"><i class="fas fa-envelope me-2"></i>info@natali-agro.com.ua</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Навігація</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="index.html" class="text-white text-decoration-none">Головна</a></li>
+                    <li><a href="about.html" class="text-white text-decoration-none">Про нас</a></li>
+                    <li><a href="products.html" class="text-white text-decoration-none">Продукція</a></li>
+                    <li><a href="contacts.html" class="text-white text-decoration-none">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center small mb-0">&copy; 2025 ПСП "Наталі". Усі права захищені. Код ЄДРПОУ: 30830710</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
